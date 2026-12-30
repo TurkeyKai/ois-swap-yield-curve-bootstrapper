@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ois-swap-yield-curve-bootstrapper"
+version = "0.1.0"
+description = "Zero-dependency OIS/SOFR par swap yield-curve bootstrapper, IRS pricer, bucketed PV01 & local LM Studio rates brief."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Kai Teng (TurkeyKai)" }]
+dependencies = []
+
+[project.scripts]
+ois-swap-yield-curve-bootstrapper = "ois_bootstrap.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>OIS / Par Swap Curve Bootstrapper Report</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#fffaf4;color:#2c1d13;margin:0;padding:32px}
+.wrap{max-width:920px;margin:0 auto;background:#fffdf9;border:1px solid #efd8c2;border-radius:16px;padding:28px}
+h1{margin:0 0 6px;color:#7c2d12} .sub{color:#6b4c3b;margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px}
+.kpi{background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:14px}
+.kpi .lbl{font-size:12px;color:#9a3412;text-transform:uppercase} .kpi .val{font-size:19px;font-weight:700;margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:18px}
+th,td{padding:8px 10px;border-bottom:1px solid #f1dfce;text-align:right} th:first-child,td:first-child{text-align:left}
+th{background:#fff4e6;color:#7c2d12}
+</style></head><body><div class="wrap">
+<h1>OIS / Par Swap Yield Curve Bootstrapper &amp; IRS Valuation</h1>
+<p class="sub">$10.0M 7Y Receive-Fixed 4.50% IRS · Exact Discount Factors, Zero Rates &amp; 1Y Forwards</p>
+<div class="grid">
+  <div class="kpi"><div class="lbl">7Y Par Rate</div><div class="val">4.280%</div></div>
+  <div class="kpi"><div class="lbl">Swap NPV</div><div class="val">$+131,242</div></div>
+  <div class="kpi"><div class="lbl">Parallel DV01</div><div class="val">$-6,012/bp</div></div>
+  <div class="kpi"><div class="lbl">Annuity PV01</div><div class="val">$5,966</div></div>
+</div>
+<svg viewBox="0 0 760 280" width="100%" style="background:#fffaf2;border:1px solid #f1dfce;border-radius:12px">
+  <polyline fill="none" stroke="#7c2d12" stroke-width="2.5" points="64.0,137.8 138.2,169.9 212.4,180.1 286.7,176.3 360.9,167.3 435.1,157.0 509.3,146.8 583.6,137.8 657.8,128.8 732.0,121.2"/>
+  <polyline fill="none" stroke="#15803d" stroke-width="2.5" points="64.0,149.6 138.2,181.0 212.4,191.0 286.7,186.9 360.9,177.5 435.1,166.6 509.3,155.6 583.6,145.8 657.8,135.9 732.0,127.2"/>
+  <polyline fill="none" stroke="#c2410c" stroke-width="2.5" stroke-dasharray="6,4" points="64.0,149.6 138.2,212.4 212.4,211.1 286.7,174.5 360.9,139.7 435.1,112.2 509.3,89.4 583.6,77.5 657.8,56.3 732.0,49.6"/>
+  <text x="74" y="38" font-size="12" fill="#7c2d12">● Par Swap Rate</text>
+  <text x="204" y="38" font-size="12" fill="#15803d">● Cont. Zero Rate</text>
+  <text x="344" y="38" font-size="12" fill="#c2410c">-- Implied 1Y Forward</text>
+</svg>
+<table><thead><tr><th>Tenor</th><th>Par Swap Rate</th><th>Discount Factor P(0,T)</th><th>Zero Rate (Cont.)</th><th>1Y Forward Rate</th></tr></thead>
+<tbody><tr><td>1Y</td><td>4.350%</td><td>0.958313</td><td>4.258%</td><td>4.258%</td></tr>
+<tr><td>2Y</td><td>4.100%</td><td>0.922871</td><td>4.013%</td><td>3.769%</td></tr>
+<tr><td>3Y</td><td>4.020%</td><td>0.888653</td><td>3.935%</td><td>3.778%</td></tr>
+<tr><td>4Y</td><td>4.050%</td><td>0.853264</td><td>3.967%</td><td>4.064%</td></tr>
+<tr><td>5Y</td><td>4.120%</td><td>0.817065</td><td>4.041%</td><td>4.335%</td></tr>
+<tr><td>6Y</td><td>4.200%</td><td>0.780723</td><td>4.126%</td><td>4.550%</td></tr>
+<tr><td>7Y</td><td>4.280%</td><td>0.744674</td><td>4.212%</td><td>4.727%</td></tr>
+<tr><td>8Y</td><td>4.350%</td><td>0.709629</td><td>4.288%</td><td>4.820%</td></tr>
+<tr><td>9Y</td><td>4.420%</td><td>0.675116</td><td>4.365%</td><td>4.986%</td></tr>
+<tr><td>10Y</td><td>4.480%</td><td>0.641947</td><td>4.433%</td><td>5.038%</td></tr></tbody></table>
+</div></body></html>
